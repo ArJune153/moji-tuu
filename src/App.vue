@@ -48,7 +48,7 @@ export default {
   background-image: url('/src/assets/bg-red2.png'); 
   background-size: cover;
   background-position: center;
-  filter: blur(8px); 
+  filter: blur(100px); 
   z-index: -1;
 }
 
