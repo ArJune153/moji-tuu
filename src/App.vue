@@ -45,10 +45,10 @@ export default {
   left: 0;
   right: 0;
   bottom: 0;
-  background-image: url('/src/assets/bg-green5.jpg'); 
+  background-image: url('/src/assets/bg-red2.png'); 
   background-size: cover;
   background-position: center;
-  filter: blur(8px); 
+  filter: blur(100px); 
   z-index: -1;
 }
 
